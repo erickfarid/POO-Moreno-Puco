@@ -37,3 +37,33 @@
 2026-10-27 19:51:53.220: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-10-27 19:51:53.220: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-10-27 21:03:15.427: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-05 19:54:25.831: [INFO] CurrentProfilePath: C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-05 19:54:25.831: [INFO] Profiles total count: 1
+2026-11-05 19:54:25.831: [INFO] Profile: name=Perfil 1 path=C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-27T19:53:48.915Z
+2026-11-05 19:54:25.831: [INFO] LastUsedProfileDir: C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-05 19:54:25.831: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-27T19:53:48.915Z
+2026-11-05 19:54:25.831: [INFO] OnDoneLoading sync enabled: 0
+2026-11-05 19:54:25.831: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-05 19:54:25.831: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-05 19:54:25.831: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-05 20:52:26.031: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-05 20:52:54.791: [INFO] CurrentProfilePath: C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-05 20:52:54.791: [INFO] Profiles total count: 1
+2026-11-05 20:52:54.792: [INFO] Profile: name=Perfil 1 path=C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-27T19:53:48.915Z
+2026-11-05 20:52:54.792: [INFO] LastUsedProfileDir: C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-05 20:52:54.792: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-10-27T19:53:48.915Z
+2026-11-05 20:52:54.792: [INFO] OnDoneLoading sync enabled: 0
+2026-11-05 20:52:54.792: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-05 20:52:54.792: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-05 20:52:54.792: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-05 20:56:05.923: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 19:08:48.217: [INFO] CurrentProfilePath: C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 19:08:48.217: [INFO] Profiles total count: 1
+2026-11-10 19:08:48.217: [INFO] Profile: name=Perfil 1 path=C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-05T20:53:21.753Z
+2026-11-10 19:08:48.217: [INFO] LastUsedProfileDir: C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-10 19:08:48.217: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\FIEECEC\Documents\EclipseWork\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-05T20:53:21.753Z
+2026-11-10 19:08:48.217: [INFO] OnDoneLoading sync enabled: 0
+2026-11-10 19:08:48.217: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-10 19:08:48.217: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-10 19:08:48.217: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-10 20:37:57.248: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
